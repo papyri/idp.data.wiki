@@ -31,7 +31,7 @@ the Editor refused to validate
 At present it validates because grc is declared as the “main” language.  
 
 Ticket for this is [#80](https://github.com/sosol/sosol/issues/80).  
-Now done: [https://github.com/papyri/xsugar/commit/48e5a9f26d60665e4779d8c465f3d9c56f6629a2]  
+Now done: [48e5a9f](https://github.com/papyri/xsugar/commit/48e5a9f26d60665e4779d8c465f3d9c56f6629a2)  
 
 ### LTR / RTL problems
 
