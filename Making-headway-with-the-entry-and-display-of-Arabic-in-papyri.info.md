@@ -47,7 +47,16 @@ see the googledoc for details (Google knows how to display ;) )
 
 [LTR / RTL examples](https://docs.google.com/document/d/1p4kgL-5VYum0mt_NlF-C0m4Sfo1RFdzJSZvn18Y4LTQ/edit)
 
-Ticket for this is [#86](https://github.com/sosol/sosol/issues/86)  
+Ticket for this is [#86](https://github.com/sosol/sosol/issues/86) 
+
+### List of six DDB files where there is Arabic entry
+
+http://papyri.info/ddbdp/p.lond;4;1346  
+http://papyri.info/ddbdp/p.lond;4;1353  
+http://papyri.info/ddbdp/p.lond;4;1378  
+http://papyri.info/ddbdp/sb;1;5638  
+http://papyri.info/ddbdp/sb;6;9576  
+http://papyri.info/ddbdp/cpr;3;38   
 
 
 
