@@ -9,9 +9,13 @@ which is turned into a `<idno type=”APD”>Grohmann_Apercu_p_41</idno>`
 in  
 https://github.com/papyri/idp.data/blob/master/DDB_EpiDoc_XML/sb/sb.6/sb.6.9576.xml#L19
 
-I would like to use the content of the `<idno type=”APD”>` tag in order to build a link back to the relevant APD text. 
+I would like to use the content of the `<idno type=”APD”>` tag in order to build a link back to the relevant APD text.  
+To be surfaced under “related sources” like GLRT  
+e.g.  
+http://papyri.info/ddbdp/bgu;1;39
 
-Ticket for this is: 
+
+Ticket for this is: [#9](https://github.com/papyri/navigator/issues/9)
 
 ### Make sure that `xml:lang="ara"` is available in Leiden+ / sosol
 
